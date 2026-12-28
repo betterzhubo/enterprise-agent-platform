@@ -1,4 +1,5 @@
 # Policy Engine
+> 中文版本：[简体中文](./policy-engine.zh-CN.md)
 
 ## 1. Purpose
 Policy Engine is a core security service. It makes server-side decisions about business scope, application access, tool execution, resource access, approval and output constraints.
