@@ -1,4 +1,5 @@
 # Multi-Tenancy and Deployment
+> 中文版本：[简体中文](./multi-tenancy.zh-CN.md)
 
 ## 1. One codebase, two deployment modes
 The platform must support shared SaaS with multiple customer tenants and independent enterprise deployments, including private cloud and isolated intranet.
