@@ -17,7 +17,9 @@ A traditional administration-first Agent console would expose too much technical
 5. **Deployment:** One codebase supports shared SaaS multi-tenancy and independent enterprise deployments.
 6. **Extensibility:** Core platform + Business Applications + versioned Business Plugins + Tools.
 7. **Runtime strategy:** Evaluate and reuse an open-source Agent runtime before building a custom runtime.
-8. **Implementation baseline:** Java 21 + Spring Boot is the initial candidate for platform management services; exact stack and open-source foundation remain subject to technical review.
+8. **Primary backend language:** Python is the default language for platform services, Agent integration, plugin adapters and workflow services. FastAPI is the initial API framework candidate; PostgreSQL, Redis and a durable task queue are evaluated as supporting infrastructure.
+9. **Agent foundation:** Dify is the first Runtime candidate and is integrated through a versioned adapter/API boundary. The platform—not Dify—owns customer tenancy, identity, application assignment, business policy, resource authorization, audit and commercial entitlements. Dify is not trusted as the platform authorization authority.
+10. **Deployment and licensing:** Shared Dify Runtime and per-customer Dify Runtime topologies must be evaluated separately against the applicable Dify license. Obtain written clarification before commercial deployment; an external control plane does not by itself settle whether a shared Dify service is a multi-tenant environment.
 
 ## Consequences
 Positive: familiar low-friction experience for business users; administrators retain control of business capabilities and data; plugins can evolve independently from the platform core; SaaS and private deployment share core semantics.
