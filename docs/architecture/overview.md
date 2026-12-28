@@ -1,4 +1,5 @@
 # Architecture Overview
+> 中文版本：[简体中文](./overview.zh-CN.md)
 
 ## 1. Architecture goals
 - Deliver a personal-Agent-like interaction experience.
