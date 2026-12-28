@@ -1,4 +1,5 @@
 # Product Requirements
+> 中文版本：[简体中文](./product-requirements.zh-CN.md)
 
 **Status:** Confirmed product direction; implementation requirements are baseline proposals.
 
