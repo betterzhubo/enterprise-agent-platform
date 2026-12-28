@@ -71,3 +71,11 @@ The existing early planning documents will be progressively migrated to this con
 ## License
 
 No project license has been selected. The decision is deferred until dependency licensing and commercial distribution models have been reviewed.
+
+## Implementation baseline
+
+- **Primary backend language: Python**, with FastAPI as the initial API framework candidate.
+- **Agent foundation: Dify**, integrated behind a versioned Runtime Adapter.
+- **Platform-owned responsibilities:** customer tenancy, identity, application assignment, authorization/policy, resource access, audit, quotas and customer APIs.
+- Dify is an execution foundation, not the platform's authorization authority. Shared versus per-customer Dify deployment must be checked against Dify's current license before commercial rollout.
+- Java may be introduced for a separately justified service, but is not the default for new modules.
