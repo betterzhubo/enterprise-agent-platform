@@ -3,7 +3,7 @@
 - **Stage:** Phase 0 / Agent Runtime foundation validation
 - **Review date:** 2026-12-28
 - **Target:** Dify 1.21.1
-- **Source baseline:** `langgenius/dify@a2d31dac007502fa7ebdcf83dac31cfe4532b2ac`
+- **Source baseline:** `langgenius/dify@08a0c35ed107b59bcab589e9bef4e2e77f081825`
 - **Status:** First-pass source and official-document review complete; local deployment, end-to-end API tests, cross-tenant security tests, and offline drills remain outstanding
 - **Conclusion:** Retain Dify as the first candidate. Do not approve shared-SaaS production use yet. Dify is not the identity or authorization authority, and plugins must not bypass the platform Tool Gateway.
 
@@ -25,7 +25,7 @@ This stage does not implement the platform database, identity system, business A
 | Item | Finding |
 |---|---|
 | Dify deployment image | `langgenius/dify-api:1.21.1` (all other service image tags must also be recorded) |
-| Dify source commit | `a2d31dac007502fa7ebdcf83dac31cfe4532b2ac` |
+| Dify source commit | `08a0c35ed107b59bcab589e9bef4e2e77f081825` |
 | Main backend | Python |
 | Plugin daemon | Separate Go service |
 | Deployment entry | `docker/docker-compose.yaml` |
@@ -209,12 +209,12 @@ The foundation validation can close and platform database/identity design can be
 
 ## 9. Official and Source Evidence
 
-- Dify source baseline: https://github.com/langgenius/dify/tree/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac
-- Dify LICENSE (pinned commit): https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/LICENSE
-- Account / Tenant / TenantAccountJoin: https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/models/account.py
-- Service API token admission: https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/controllers/service_api/wraps.py
-- Dataset tenant ownership: https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/models/dataset.py
-- Docker Compose: https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/docker/docker-compose.yaml
+- Dify source baseline: https://github.com/langgenius/dify/tree/08a0c35ed107b59bcab589e9bef4e2e77f081825
+- Dify LICENSE (pinned commit): https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/LICENSE
+- Account / Tenant / TenantAccountJoin: https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/models/account.py
+- Service API token admission: https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/controllers/service_api/wraps.py
+- Dataset tenant ownership: https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/models/dataset.py
+- Docker Compose: https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/docker/docker-compose.yaml
 - Plugin Daemon: https://github.com/langgenius/dify-plugin-daemon
 - API guide: https://docs.dify.ai/en/api-reference/guides/get-started
 - Access Tokens: https://docs.dify.ai/en/self-host/use-dify/workspace/access-tokens
