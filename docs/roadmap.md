@@ -1,4 +1,5 @@
 # Roadmap
+> 中文版本：[简体中文](./roadmap.zh-CN.md)
 
 This roadmap is a planning sequence, not a claim that listed capabilities already exist.
 
