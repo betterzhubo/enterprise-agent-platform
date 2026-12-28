@@ -3,7 +3,7 @@
 - **验证阶段：** Phase 0 / Agent Runtime 底座验证
 - **核查日期：** 2026-12-28
 - **核查对象：** Dify 1.21.1
-- **源码基线：** `langgenius/dify@a2d31dac007502fa7ebdcf83dac31cfe4532b2ac`
+- **源码基线：** `langgenius/dify@08a0c35ed107b59bcab589e9bef4e2e77f081825`
 - **当前状态：** 第一轮源码与官方文档核查完成；本地部署、API 端到端、跨租户攻击测试和离线演练尚未执行
 - **结论：** Dify 保留为第一候选；暂不批准共享 SaaS 生产使用，不把 Dify 作为身份或授权权威，不允许插件绕过平台 Tool Gateway。
 
@@ -25,7 +25,7 @@
 | 项目 | 核查结果 |
 |---|---|
 | Dify 部署镜像 | `langgenius/dify-api:1.21.1`（同一 Compose 基线还需核对其他服务镜像标签） |
-| Dify 源码提交 | `a2d31dac007502fa7ebdcf83dac31cfe4532b2ac` |
+| Dify 源码提交 | `08a0c35ed107b59bcab589e9bef4e2e77f081825` |
 | 主后端 | Python |
 | 插件守护进程 | 独立 Go 服务 |
 | 部署入口 | `docker/docker-compose.yaml` |
@@ -209,12 +209,12 @@ Dify 提供 Docker Compose 自托管路径，服务由 API、Worker、Web、数�
 
 ## 9. 官方与源码证据
 
-- Dify 源码基线： https://github.com/langgenius/dify/tree/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac
-- Dify LICENSE（固定 commit）： https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/LICENSE
-- Account / Tenant / TenantAccountJoin： https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/models/account.py
-- Service API token admission： https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/controllers/service_api/wraps.py
-- Dataset tenant ownership： https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/api/models/dataset.py
-- Docker Compose： https://github.com/langgenius/dify/blob/a2d31dac007502fa7ebdcf83dac31cfe4532b2ac/docker/docker-compose.yaml
+- Dify 源码基线： https://github.com/langgenius/dify/tree/08a0c35ed107b59bcab589e9bef4e2e77f081825
+- Dify LICENSE（固定 commit）： https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/LICENSE
+- Account / Tenant / TenantAccountJoin： https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/models/account.py
+- Service API token admission： https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/controllers/service_api/wraps.py
+- Dataset tenant ownership： https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/api/models/dataset.py
+- Docker Compose： https://github.com/langgenius/dify/blob/08a0c35ed107b59bcab589e9bef4e2e77f081825/docker/docker-compose.yaml
 - Plugin Daemon： https://github.com/langgenius/dify-plugin-daemon
 - API guide： https://docs.dify.ai/en/api-reference/guides/get-started
 - Access Tokens： https://docs.dify.ai/en/self-host/use-dify/workspace/access-tokens
