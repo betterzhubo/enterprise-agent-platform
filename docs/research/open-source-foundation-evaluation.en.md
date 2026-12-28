@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-Prioritize a POC of **Dify + Java 21/Spring Boot Control Plane + custom web workspace + Policy Engine/Tool Gateway**.
+Prioritize a POC of **Dify + Python/FastAPI platform services + custom web workspace + Policy Engine/Tool Gateway**.
 
 This recommendation has two prerequisites:
 
@@ -75,7 +75,7 @@ The Plugin Daemon's local mode uses subprocesses. A subprocess does not automati
 
 This project should:
 - Allow Dify to call only controlled tool adapters provided by this platform.
-- Have those adapters call the Java Tool Gateway, where the Policy Engine makes the final authorization decision.
+- Have those adapters call the Python Tool Gateway, where the Policy Engine makes the final authorization decision.
 - Place high-risk, lower-trust, or resource-intensive plugins in separate containers or stronger isolation boundaries.
 - Prevent plugins from holding global database credentials, host access, or unrestricted network egress.
 - Review plugin packages, dependencies, signatures, versions, and network destinations.
@@ -89,9 +89,9 @@ Dify's internal user/Workspace/application permissions can serve as underlying m
 ### 4.3 Recommended Integration Boundaries
 
 - Custom frontend: unified workspace, conversation list, business application list, task status, and approval UX.
-- Java Control Plane: tenants, users, identity, application publishing, model policies, plugin registration, policies, audit, and releases.
-- Java Policy Engine: business scope, application access, resource permissions, tool authorization, approvals, and output controls.
-- Java Tool Gateway: the only entry point for protected tool calls originating from Dify.
+- Python Control Plane: tenants, users, identity, application publishing, model policies, plugin registration, policies, audit, and releases.
+- Python Policy Engine: business scope, application access, resource permissions, tool authorization, approvals, and output controls.
+- Python Tool Gateway: the only entry point for protected tool calls originating from Dify.
 - Dify Runtime Adapter: encapsulates Dify APIs, app/workflow invocation, streaming responses, and runtime-state mapping.
 - Dify: performs Agent/Workflow reasoning and orchestration, but does not own final authorization decisions.
 - External retrieval service: for sensitive data, prefer an external retrieval adapter that filters by authorization before passing permitted chunks to the model.
@@ -141,7 +141,7 @@ Recommended topology:
 ```text
 Enterprise Web Workspace
           |
-Java API / Identity / Tenant Context
+Python API / Identity / Tenant Context
           |
 Application Router + Policy Engine
           |
@@ -151,7 +151,7 @@ Dify Agent / Workflow Runtime
           |
 Controlled Tool Adapter
           |
-Java Tool Gateway + Policy Engine
+Python Tool Gateway + Policy Engine
           |
 Business APIs / Isolated Plugins / Data Services
 ```
