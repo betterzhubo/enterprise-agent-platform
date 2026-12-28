@@ -56,6 +56,14 @@
 
 | 主题 | 中文 | English |
 |---|---|---|
+| 产品需求 | [中文](docs/product/product-requirements.zh-CN.md) | [English](docs/product/product-requirements.md) |
+| 用户体验 | [中文](docs/product/user-experience.zh-CN.md) | [English](docs/product/user-experience.md) |
+| 业务范围策略 | [中文](docs/product/business-scope-policy.zh-CN.md) | [English](docs/product/business-scope-policy.md) |
+| 架构概览 | [中文](docs/architecture/overview.zh-CN.md) | [English](docs/architecture/overview.md) |
+| 策略引擎 | [中文](docs/architecture/policy-engine.zh-CN.md) | [English](docs/architecture/policy-engine.md) |
+| 多租户与部署 | [中文](docs/architecture/multi-tenancy.zh-CN.md) | [English](docs/architecture/multi-tenancy.md) |
+| ADR 0001 | [中文](docs/adr/0001-product-and-architecture-baseline.zh-CN.md) | [English](docs/adr/0001-product-and-architecture-baseline.md) |
+| 项目路线图 | [中文](docs/roadmap.zh-CN.md) | [English](docs/roadmap.md) |
 | 开源底座评估 | [技术评估](docs/research/open-source-foundation-evaluation.zh-CN.md) | [Evaluation](docs/research/open-source-foundation-evaluation.en.md) |
 
 现有早期规划文档将按此规范逐步补齐中文版本；新增文档必须同时提交中英文版本。
