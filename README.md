@@ -56,6 +56,14 @@ Product, architecture, and research documents use paired Chinese and English fil
 
 | Topic | 中文 | English |
 |---|---|---|
+| Product requirements | [中文](docs/product/product-requirements.zh-CN.md) | [English](docs/product/product-requirements.md) |
+| User experience | [中文](docs/product/user-experience.zh-CN.md) | [English](docs/product/user-experience.md) |
+| Business scope policy | [中文](docs/product/business-scope-policy.zh-CN.md) | [English](docs/product/business-scope-policy.md) |
+| Architecture overview | [中文](docs/architecture/overview.zh-CN.md) | [English](docs/architecture/overview.md) |
+| Policy Engine | [中文](docs/architecture/policy-engine.zh-CN.md) | [English](docs/architecture/policy-engine.md) |
+| Multi-tenancy and deployment | [中文](docs/architecture/multi-tenancy.zh-CN.md) | [English](docs/architecture/multi-tenancy.md) |
+| ADR 0001 | [中文](docs/adr/0001-product-and-architecture-baseline.zh-CN.md) | [English](docs/adr/0001-product-and-architecture-baseline.md) |
+| Roadmap | [中文](docs/roadmap.zh-CN.md) | [English](docs/roadmap.md) |
 | Open-source foundation evaluation | [中文评估](docs/research/open-source-foundation-evaluation.zh-CN.md) | [Evaluation](docs/research/open-source-foundation-evaluation.en.md) |
 
 The existing early planning documents will be progressively migrated to this convention. All new documents must be committed in both languages.
