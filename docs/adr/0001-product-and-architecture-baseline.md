@@ -1,4 +1,5 @@
 # ADR 0001: Product and Architecture Baseline
+> 中文版本：[简体中文](./0001-product-and-architecture-baseline.zh-CN.md)
 
 - **Status:** Accepted as planning baseline
 - **Date:** 2026-12-28
