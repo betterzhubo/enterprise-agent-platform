@@ -1,4 +1,5 @@
 # User Experience
+> 中文版本：[简体中文](./user-experience.zh-CN.md)
 
 ## 1. Default entry
 The default experience is **Unified Assistant + Business Application List**.
