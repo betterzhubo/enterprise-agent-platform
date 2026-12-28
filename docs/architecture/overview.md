@@ -70,3 +70,13 @@ Start with a modular Docker Compose topology. Keep service contracts and tenant 
 No base platform is selected yet. Evaluate candidates by source-level evidence for Agent and workflow runtime, model provider management, plugin registry/execution isolation, tenant isolation and RBAC, application publishing/API access, policy extension points, offline/private deployment, and license/commercial redistribution obligations.
 
 Do not equate multi-user support with full tenant isolation, Docker support with offline operation, or MCP support with a complete plugin system.
+
+## 8. Implementation technology baseline
+
+- **Primary backend language:** Python.
+- **API framework:** FastAPI is the initial candidate for platform APIs and runtime adapters.
+- **Agent foundation:** Dify is the first Agent/Workflow Runtime candidate, accessed through a versioned adapter and supported APIs rather than direct coupling to its internal database schema.
+- **Platform ownership:** The custom platform owns customer tenancy, identity, application assignment, policy decisions, resource authorization, audit, quotas and customer-facing APIs. Dify executes approved Agent/Workflow workloads but is not the source of truth for platform authorization.
+- **Supporting services:** PostgreSQL for transactional platform data; Redis for cache and ephemeral coordination; a durable queue/worker system for long-running tasks; object storage for files and artifacts.
+- **Workload separation:** CPU-intensive document parsing, OCR and untrusted plugin execution should run in isolated workers/containers, not in API request processes.
+- **Java is not prohibited:** A separately justified high-throughput or legacy integration service may use Java, but new platform modules default to Python to avoid unnecessary polyglot complexity.
