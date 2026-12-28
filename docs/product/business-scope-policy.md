@@ -1,4 +1,5 @@
 # Business Scope and User-Facing Policy
+> 中文版本：[简体中文](./business-scope-policy.zh-CN.md)
 
 ## 1. Default policy
 The platform uses **strict business-scope restriction** by default. An application must not answer unrelated questions merely because the underlying model is capable of doing so.
