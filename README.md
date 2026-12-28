@@ -79,3 +79,9 @@ No project license has been selected. The decision is deferred until dependency 
 - **Platform-owned responsibilities:** customer tenancy, identity, application assignment, authorization/policy, resource access, audit, quotas and customer APIs.
 - Dify is an execution foundation, not the platform's authorization authority. Shared versus per-customer Dify deployment must be checked against Dify's current license before commercial rollout.
 - Java may be introduced for a separately justified service, but is not the default for new modules.
+
+
+## Runtime Foundation Validation
+
+- [Dify Runtime Technical Validation Record](./docs/research/dify-runtime-poc.en.md)
+- [简体中文版本](./docs/research/dify-runtime-poc.zh-CN.md)
