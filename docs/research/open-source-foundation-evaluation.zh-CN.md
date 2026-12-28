@@ -6,7 +6,7 @@
 
 ## 1. 执行摘要
 
-建议优先验证 **Dify + Java 21/Spring Boot Control Plane + 自有 Web 工作台 + Policy Engine/Tool Gateway** 的组合。
+建议优先验证 **Dify + Python/FastAPI 平台服务 + 自有 Web 工作台 + Policy Engine/Tool Gateway** 的组合。
 
 这项建议有两个前提：
 
@@ -75,7 +75,7 @@ Plugin Daemon 的本地运行方式是子进程模型。子进程不自动提供
 
 本项目应：
 - 只允许 Dify 调用本项目提供的受控工具适配器。
-- 适配器再调用 Java Tool Gateway，由 Policy Engine 做最终授权。
+- 适配器再调用 Python Tool Gateway，由 Policy Engine 做最终授权。
 - 高风险、低信任或资源密集型插件放到独立容器/隔离运行环境。
 - 禁止插件直接持有数据库超级凭证、宿主机访问权或不受控网络出口。
 - 对插件包、依赖、签名、版本和网络目的地进行审查。
@@ -89,9 +89,9 @@ Workspace 级隔离不能自动满足用户、业务应用、部门、数据资�
 ### 4.3 推荐集成边界
 
 - 自有前端：统一工作台、会话列表、业务应用列表、任务状态和审批体验。
-- Java Control Plane：租户、用户、身份、应用发布、模型策略、插件登记、策略、审计和版本。
-- Java Policy Engine：业务范围、应用访问、资源权限、工具授权、审批和输出控制。
-- Java Tool Gateway：Dify 所有受保护工具调用的唯一入口。
+- Python Control Plane：租户、用户、身份、应用发布、模型策略、插件登记、策略、审计和版本。
+- Python Policy Engine：业务范围、应用访问、资源权限、工具授权、审批和输出控制。
+- Python Tool Gateway：Dify 所有受保护工具调用的唯一入口。
 - Dify Runtime Adapter：封装 Dify API、应用/工作流调用、流式响应和运行状态映射。
 - Dify：承担 Agent/Workflow 推理编排，不拥有最终授权决策权。
 - 外部知识检索服务：对敏感数据优先采用外部检索适配器，先授权过滤，再把允许的片段交给模型。
@@ -141,7 +141,7 @@ Workspace 级隔离不能自动满足用户、业务应用、部门、数据资�
 ```text
 Enterprise Web Workspace
           |
-Java API / Identity / Tenant Context
+Python API / Identity / Tenant Context
           |
 Application Router + Policy Engine
           |
@@ -151,7 +151,7 @@ Dify Agent / Workflow Runtime
           |
 Controlled Tool Adapter
           |
-Java Tool Gateway + Policy Engine
+Python Tool Gateway + Policy Engine
           |
 Business APIs / Isolated Plugins / Data Services
 ```
