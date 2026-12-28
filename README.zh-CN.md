@@ -79,3 +79,9 @@
 - **平台自主管理：** 客户租户、身份、应用分配、授权/策略、资源访问、审计、配额和客户 API。
 - Dify 是任务执行底座，不是平台最终授权机构。商业上线前，必须依据 Dify 当前许可分别核实共享 Runtime 和每客户独立 Runtime 的部署方式。
 - 只有某个独立服务存在明确理由时才考虑引入 Java；新模块默认不采用 Java。
+
+
+## 底座技术验证
+
+- [Dify Runtime 技术验证记录](./docs/research/dify-runtime-poc.zh-CN.md)
+- [Dify Runtime Technical Validation Record](./docs/research/dify-runtime-poc.en.md)
